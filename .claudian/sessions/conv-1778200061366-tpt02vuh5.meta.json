@@ -1,0 +1,23 @@
+{
+  "id": "conv-1778200061366-tpt02vuh5",
+  "providerId": "claude",
+  "title": "整理Claude Code常用命令与配置",
+  "titleGenerationStatus": "success",
+  "createdAt": 1778200061366,
+  "updatedAt": 1779022073073,
+  "lastResponseAt": 1779022073073,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "42fa970d-1147-4e32-9ef8-94036e02d7ee"
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 90,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 139904,
+    "contextWindow": 200000,
+    "contextTokens": 139994,
+    "percentage": 70,
+    "contextWindowIsAuthoritative": true
+  }
+}

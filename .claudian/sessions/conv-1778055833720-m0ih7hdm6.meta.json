@@ -1,0 +1,23 @@
+{
+  "id": "conv-1778055833720-m0ih7hdm6",
+  "providerId": "claude",
+  "title": "Analyze microbit state machine refactor",
+  "titleGenerationStatus": "success",
+  "createdAt": 1778055833721,
+  "updatedAt": 1778200010800,
+  "lastResponseAt": 1778125634366,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "4175a56e-9c6c-42dc-a16a-73ce6457f7b2"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 497,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 96256,
+    "contextWindow": 200000,
+    "contextTokens": 96753,
+    "percentage": 48,
+    "contextWindowIsAuthoritative": true
+  }
+}

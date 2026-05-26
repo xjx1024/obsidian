@@ -1,0 +1,23 @@
+{
+  "id": "conv-1777687912729-8694ygfic",
+  "providerId": "claude",
+  "title": "添加 fix 技能实现资料摄入流程",
+  "titleGenerationStatus": "success",
+  "createdAt": 1777687912729,
+  "updatedAt": 1777691855613,
+  "lastResponseAt": 1777691542176,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "56439407-2f74-4e4f-b748-64aaf9b1113d"
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 1081,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 92032,
+    "contextWindow": 200000,
+    "contextTokens": 93113,
+    "percentage": 47,
+    "contextWindowIsAuthoritative": false
+  }
+}

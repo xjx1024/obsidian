@@ -1,0 +1,22 @@
+{
+  "id": "conv-1777693563825-wsh6nbg3x",
+  "providerId": "claude",
+  "title": "Review wiki folder structure and ingest skill",
+  "titleGenerationStatus": "success",
+  "createdAt": 1777693563825,
+  "updatedAt": 1777871069630,
+  "lastResponseAt": 1777776133749,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "2c3f8718-8199-4215-9242-74c406125be3"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 821,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 143872,
+    "contextWindow": 200000,
+    "contextTokens": 144693,
+    "percentage": 72
+  }
+}

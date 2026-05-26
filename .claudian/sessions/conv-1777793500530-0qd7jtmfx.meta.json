@@ -1,0 +1,23 @@
+{
+  "id": "conv-1777793500530-0qd7jtmfx",
+  "providerId": "claude",
+  "title": "Execute `/fix` to standardize raw MD files",
+  "titleGenerationStatus": "success",
+  "createdAt": 1777793500530,
+  "updatedAt": 1777871070669,
+  "lastResponseAt": 1777793956008,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "1698481c-70cd-473f-829b-e3b3e22a207e"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 53,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 37504,
+    "contextWindow": 200000,
+    "contextTokens": 37557,
+    "percentage": 19,
+    "contextWindowIsAuthoritative": true
+  }
+}

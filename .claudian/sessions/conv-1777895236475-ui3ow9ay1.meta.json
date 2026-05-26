@@ -1,0 +1,23 @@
+{
+  "id": "conv-1777895236475-ui3ow9ay1",
+  "providerId": "claude",
+  "title": "解释Syncthing同步冲突原因",
+  "titleGenerationStatus": "success",
+  "createdAt": 1777895236476,
+  "updatedAt": 1778125637666,
+  "lastResponseAt": 1777897722095,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "31380b04-eb67-4192-89f8-7cbc8ab16d98"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 10980,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 10980,
+    "percentage": 5,
+    "contextWindowIsAuthoritative": true
+  }
+}

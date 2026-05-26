@@ -1,0 +1,9 @@
+/* Claudian 输入框尺寸调优
+ * ── 不改 flex 布局，只调高度 ──
+ */
+.claudian-input {
+  min-height: 200px !important;   /* ← 最小高度（空输入时） */
+  max-height: 300px !important;   /* ← 最大高度（超出后内部滚动） */
+  overflow-y: auto !important;
+  scrollbar-gutter: stable !important;
+}

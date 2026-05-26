@@ -1,0 +1,26 @@
+{
+  "id": "conv-1777687485960-xeaboeqaa",
+  "providerId": "claude",
+  "title": "---",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1777687485960,
+  "updatedAt": 1777691855036,
+  "lastResponseAt": 1777687802412,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "4c9b5392-dc5a-4af2-bb57-c5f18e735537",
+    "previousProviderSessionIds": [
+      "86669d54-885c-4163-9e85-65d46ab11721"
+    ]
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 20932,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 128,
+    "contextWindow": 200000,
+    "contextTokens": 21060,
+    "percentage": 11,
+    "contextWindowIsAuthoritative": true
+  }
+}

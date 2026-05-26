@@ -1,0 +1,23 @@
+{
+  "id": "conv-1777199447658-ep9wrpskn",
+  "providerId": "claude",
+  "title": "确认用户是否在线",
+  "titleGenerationStatus": "success",
+  "createdAt": 1777199447662,
+  "updatedAt": 1777199452205,
+  "lastResponseAt": 1777199450720,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "1a963ea7-4ec5-41aa-96a3-15db4fd3153c"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 20011,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 128,
+    "contextWindow": 200000,
+    "contextTokens": 20139,
+    "percentage": 10,
+    "contextWindowIsAuthoritative": true
+  }
+}

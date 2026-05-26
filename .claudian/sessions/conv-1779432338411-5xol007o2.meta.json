@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779432338411-5xol007o2",
+  "providerId": "claude",
+  "title": "解析 Claude 与 OpenClaw 配置及迁移",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779432338412,
+  "updatedAt": 1779679383557,
+  "lastResponseAt": 1779433944720,
+  "sessionId": "3ff07b8c-921e-4aa0-9f3b-79c761afbf52",
+  "providerState": {
+    "providerSessionId": "3ff07b8c-921e-4aa0-9f3b-79c761afbf52"
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 0,
+    "percentage": 0,
+    "contextWindowIsAuthoritative": true
+  }
+}

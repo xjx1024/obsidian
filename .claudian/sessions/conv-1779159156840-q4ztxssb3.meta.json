@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779159156840-q4ztxssb3",
+  "providerId": "claude",
+  "title": "调研对比AI操作浏览器方案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779159156841,
+  "updatedAt": 1779161669457,
+  "lastResponseAt": 1779160311486,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "2df84eaf-ef7d-4358-abc2-637aee464b2f"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 131,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 91008,
+    "contextWindow": 200000,
+    "contextTokens": 91139,
+    "percentage": 46,
+    "contextWindowIsAuthoritative": true
+  }
+}

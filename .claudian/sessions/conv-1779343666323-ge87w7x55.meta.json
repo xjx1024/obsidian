@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779343666323-ge87w7x55",
+  "providerId": "claude",
+  "title": "修改输入语法规则",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779343666323,
+  "updatedAt": 1779406474077,
+  "lastResponseAt": 1779406474077,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "f3e0eb48-725a-4e48-966e-ce21100e4f89"
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 553,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 53248,
+    "contextWindow": 200000,
+    "contextTokens": 53801,
+    "percentage": 27,
+    "contextWindowIsAuthoritative": true
+  }
+}

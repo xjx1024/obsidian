@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm i *)",
+      "Read(//usr/lib/node_modules/@anthropic-ai/claude-code/bin/**)",
+      "Bash(env)"
+    ]
+  }
+}

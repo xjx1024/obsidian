@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779088867900-2p7ho9lnf",
+  "providerId": "claude",
+  "title": "查询类似扣子工作流的工具",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779088867901,
+  "updatedAt": 1779101538255,
+  "lastResponseAt": 1779099798995,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "5304d6d6-8609-43d5-aa85-e5e28111a7ef"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 362,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 77952,
+    "contextWindow": 200000,
+    "contextTokens": 78314,
+    "percentage": 39,
+    "contextWindowIsAuthoritative": true
+  }
+}

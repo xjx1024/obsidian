@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779101572294-2uhhsxt9o",
+  "providerId": "claude",
+  "title": "Compare Codex vs Claude Code",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779101572294,
+  "updatedAt": 1779106190515,
+  "lastResponseAt": 1779102318785,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "ea144ded-64ac-4bd1-a7f8-d51401e4593f"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 107,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 43648,
+    "contextWindow": 200000,
+    "contextTokens": 43755,
+    "percentage": 22,
+    "contextWindowIsAuthoritative": true
+  }
+}

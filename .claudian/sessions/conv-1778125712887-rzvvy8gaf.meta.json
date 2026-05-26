@@ -1,0 +1,23 @@
+{
+  "id": "conv-1778125712887-rzvvy8gaf",
+  "providerId": "claude",
+  "title": "解析麦字五笔拆分",
+  "titleGenerationStatus": "success",
+  "createdAt": 1778125712888,
+  "updatedAt": 1778200010165,
+  "lastResponseAt": 1778125779580,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "653f9a7f-762a-47e1-a658-c7feafda0684"
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 24034,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 24034,
+    "percentage": 12,
+    "contextWindowIsAuthoritative": true
+  }
+}

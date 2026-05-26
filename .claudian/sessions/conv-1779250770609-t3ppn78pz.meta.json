@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779250770609-t3ppn78pz",
+  "providerId": "claude",
+  "title": "解决GitHub国内访问不稳定问题",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779250770610,
+  "updatedAt": 1779318329712,
+  "lastResponseAt": 1779318180399,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "fdff41f7-16ac-4e62-84d5-f6222e76571b"
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 113,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 27136,
+    "contextWindow": 200000,
+    "contextTokens": 27249,
+    "percentage": 14,
+    "contextWindowIsAuthoritative": false
+  }
+}

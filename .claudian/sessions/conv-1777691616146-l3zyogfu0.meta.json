@@ -1,0 +1,22 @@
+{
+  "id": "conv-1777691616146-l3zyogfu0",
+  "providerId": "claude",
+  "title": "修复 Wiki 结构问题",
+  "titleGenerationStatus": "success",
+  "createdAt": 1777691616146,
+  "updatedAt": 1777692189409,
+  "lastResponseAt": 1777692114632,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "7e926e02-e07d-4f47-891b-6cf7ccdca862"
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 284,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 80384,
+    "contextWindow": 200000,
+    "contextTokens": 80668,
+    "percentage": 40
+  }
+}

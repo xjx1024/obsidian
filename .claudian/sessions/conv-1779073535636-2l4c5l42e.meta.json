@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779073535636-2l4c5l42e",
+  "providerId": "claude",
+  "title": "Query Claude Code installed skills",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779073535636,
+  "updatedAt": 1779106178350,
+  "lastResponseAt": 1779105604689,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "5c36a50a-ba01-4156-83b8-b6fcdf2409e1"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 414,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 156288,
+    "contextWindow": 200000,
+    "contextTokens": 156702,
+    "percentage": 78,
+    "contextWindowIsAuthoritative": true
+  }
+}

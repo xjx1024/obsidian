@@ -1,0 +1,23 @@
+{
+  "id": "conv-1777776183512-nxxmx3cv4",
+  "providerId": "claude",
+  "title": "执行 wiki 全局 lint 扫描",
+  "titleGenerationStatus": "success",
+  "createdAt": 1777776183512,
+  "updatedAt": 1777871075469,
+  "lastResponseAt": 1777777936480,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "fe4c85c2-931c-48d0-bc24-8f394d60f838"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 46,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 136320,
+    "contextWindow": 200000,
+    "contextTokens": 136366,
+    "percentage": 68,
+    "contextWindowIsAuthoritative": true
+  }
+}

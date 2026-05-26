@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779334783856-ken29saee",
+  "providerId": "claude",
+  "title": "配置 Syncthing 忽略 Obsidian 配置目录",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779334783856,
+  "updatedAt": 1779406900383,
+  "lastResponseAt": 1779336745233,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "6f816d66-bd59-41c1-a66a-d602e61f1d0d"
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 181,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 63744,
+    "contextWindow": 200000,
+    "contextTokens": 63925,
+    "percentage": 32,
+    "contextWindowIsAuthoritative": true
+  }
+}

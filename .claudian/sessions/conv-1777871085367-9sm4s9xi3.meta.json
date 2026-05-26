@@ -1,0 +1,22 @@
+{
+  "id": "conv-1777871085367-9sm4s9xi3",
+  "providerId": "claude",
+  "title": "执行 fix 工作流",
+  "titleGenerationStatus": "success",
+  "createdAt": 1777871085367,
+  "updatedAt": 1777877074816,
+  "lastResponseAt": 1777877073395,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "8179c38e-c9ec-45be-bef7-4426a69ab436"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 2223,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 157952,
+    "contextWindow": 200000,
+    "contextTokens": 160175,
+    "percentage": 80
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "conv-1777692126893-503tue9km",
+  "providerId": "claude",
+  "title": "运行 wiki 修复",
+  "titleGenerationStatus": "success",
+  "createdAt": 1777692126894,
+  "updatedAt": 1777692192408,
+  "lastResponseAt": 1777692145709,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "2f01f305-3ced-44cf-96be-e4d637c51c8b"
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 756,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 23680,
+    "contextWindow": 200000,
+    "contextTokens": 24436,
+    "percentage": 12
+  }
+}
