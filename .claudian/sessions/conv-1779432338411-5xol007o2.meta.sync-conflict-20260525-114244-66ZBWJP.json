@@ -1,0 +1,26 @@
+{
+  "id": "conv-1779432338411-5xol007o2",
+  "providerId": "claude",
+  "title": "分析不完整的用户查询",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779432338412,
+  "updatedAt": 1779437085367,
+  "lastResponseAt": 1779436960323,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "2289f1a1-f84d-4aca-b371-bb1fabc37d0f",
+    "previousProviderSessionIds": [
+      "3ff07b8c-921e-4aa0-9f3b-79c761afbf52"
+    ]
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 82,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 26368,
+    "contextWindow": 200000,
+    "contextTokens": 26450,
+    "percentage": 13,
+    "contextWindowIsAuthoritative": true
+  }
+}

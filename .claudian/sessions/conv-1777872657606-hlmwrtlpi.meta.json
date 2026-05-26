@@ -1,0 +1,24 @@
+{
+  "id": "conv-1777872657606-hlmwrtlpi",
+  "providerId": "claude",
+  "title": "总结当前知识库状态",
+  "titleGenerationStatus": "success",
+  "createdAt": 1777872657606,
+  "updatedAt": 1777876096767,
+  "lastResponseAt": 1777873562097,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "09072853-60d9-4ef1-ac93-a189995c8130"
+  },
+  "currentNote": "md/未命名 2.md",
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 423,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 64512,
+    "contextWindow": 200000,
+    "contextTokens": 64935,
+    "percentage": 32,
+    "contextWindowIsAuthoritative": true
+  }
+}

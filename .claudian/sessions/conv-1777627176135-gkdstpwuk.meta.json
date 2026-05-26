@@ -1,0 +1,23 @@
+{
+  "id": "conv-1777627176135-gkdstpwuk",
+  "providerId": "claude",
+  "title": "执行Wiki内容摄取",
+  "titleGenerationStatus": "success",
+  "createdAt": 1777627176135,
+  "updatedAt": 1777630339190,
+  "lastResponseAt": 1777630339189,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "3ab02f2e-0b54-4430-ab73-826113d244ff"
+  },
+  "usage": {
+    "model": "opus",
+    "inputTokens": 853,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 207744,
+    "contextWindow": 1000000,
+    "contextTokens": 208597,
+    "percentage": 21,
+    "contextWindowIsAuthoritative": true
+  }
+}

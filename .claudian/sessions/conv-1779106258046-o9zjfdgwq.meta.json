@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779106258046-o9zjfdgwq",
+  "providerId": "claude",
+  "title": "提供 Claude Code VSCode 技能安装指南",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779106258046,
+  "updatedAt": 1779161968688,
+  "lastResponseAt": 1779161968688,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "75fb9a2f-c5fa-4b92-b013-742efdfad0d2"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 179,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 131712,
+    "contextWindow": 200000,
+    "contextTokens": 131891,
+    "percentage": 66,
+    "contextWindowIsAuthoritative": true
+  }
+}

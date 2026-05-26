@@ -1,0 +1,23 @@
+{
+  "id": "conv-1777877091969-vr4moye3x",
+  "providerId": "claude",
+  "title": "Ingest raw fixes into wiki",
+  "titleGenerationStatus": "success",
+  "createdAt": 1777877091969,
+  "updatedAt": 1777895235100,
+  "lastResponseAt": 1777895138166,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "57c5681a-8f50-417d-a9e3-a0e93da2fc11"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 608,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 60672,
+    "contextWindow": 200000,
+    "contextTokens": 61280,
+    "percentage": 31,
+    "contextWindowIsAuthoritative": true
+  }
+}

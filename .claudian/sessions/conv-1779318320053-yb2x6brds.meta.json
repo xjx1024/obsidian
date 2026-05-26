@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779318320053-yb2x6brds",
+  "providerId": "claude",
+  "title": "处理简短的用户输入",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779318320054,
+  "updatedAt": 1779333863464,
+  "lastResponseAt": 1779333863464,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "fa0fc2aa-2037-4698-b8d1-a82dc8429bc6"
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 382,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 155264,
+    "contextWindow": 200000,
+    "contextTokens": 155646,
+    "percentage": 78,
+    "contextWindowIsAuthoritative": true
+  }
+}

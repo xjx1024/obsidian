@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779100392138-6l9pl3rtz",
+  "providerId": "claude",
+  "title": "解答 Claude Code Agent 并发限制",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779100392138,
+  "updatedAt": 1779102695825,
+  "lastResponseAt": 1779101181463,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "4a7e0a8e-92ff-4c29-a2be-61f04af4d3ae"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 122,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 53504,
+    "contextWindow": 200000,
+    "contextTokens": 53626,
+    "percentage": 27,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "conv-1777876224525-8tqyps2it",
+  "providerId": "claude",
+  "title": "审查修改 ingest 分批处理逻辑",
+  "titleGenerationStatus": "success",
+  "createdAt": 1777876224526,
+  "updatedAt": 1777877078982,
+  "lastResponseAt": 1777877015193,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "e6f8727b-1fa1-478d-9ce4-8ee291bb6fbd"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 2052,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 38528,
+    "contextWindow": 200000,
+    "contextTokens": 40580,
+    "percentage": 20,
+    "contextWindowIsAuthoritative": true
+  }
+}

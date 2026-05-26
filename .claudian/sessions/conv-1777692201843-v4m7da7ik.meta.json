@@ -1,0 +1,23 @@
+{
+  "id": "conv-1777692201843-v4m7da7ik",
+  "providerId": "claude",
+  "title": "修复 Wiki 相关问题",
+  "titleGenerationStatus": "success",
+  "createdAt": 1777692201843,
+  "updatedAt": 1777776176886,
+  "lastResponseAt": 1777693183098,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "4010fe09-0a9e-4374-ad44-889046ad43c7"
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 31428,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 128,
+    "contextWindow": 200000,
+    "contextTokens": 31556,
+    "percentage": 16,
+    "contextWindowIsAuthoritative": true
+  }
+}

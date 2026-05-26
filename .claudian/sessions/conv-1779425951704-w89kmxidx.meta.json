@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779425951704-w89kmxidx",
+  "providerId": "claude",
+  "title": "在",
+  "titleGenerationStatus": "pending",
+  "createdAt": 1779425951705,
+  "updatedAt": 1779437080928,
+  "lastResponseAt": 1779429897008,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "9856ee58-e4f5-49b0-9313-07e6ad49fc25"
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 58,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 45312,
+    "contextWindow": 200000,
+    "contextTokens": 45370,
+    "percentage": 23,
+    "contextWindowIsAuthoritative": true
+  }
+}

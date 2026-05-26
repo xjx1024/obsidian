@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779153765066-k8nqn3ec6",
+  "providerId": "claude",
+  "title": "研究丧尸清道夫的技术与提示词",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779153765066,
+  "updatedAt": 1779159340584,
+  "lastResponseAt": 1779159340584,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "9d66b435-9a4c-4843-8734-0c3c3a139d30"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 133,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 57600,
+    "contextWindow": 200000,
+    "contextTokens": 57733,
+    "percentage": 29,
+    "contextWindowIsAuthoritative": true
+  }
+}

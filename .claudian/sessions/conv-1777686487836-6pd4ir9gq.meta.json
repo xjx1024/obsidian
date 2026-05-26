@@ -1,0 +1,22 @@
+{
+  "id": "conv-1777686487836-6pd4ir9gq",
+  "providerId": "claude",
+  "title": "我想新建一个新技能，",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1777686487837,
+  "updatedAt": 1777686521342,
+  "lastResponseAt": 1777686489399,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "4bf9b94b-fa09-4ad4-9056-8ab4531ae19d"
+  },
+  "usage": {
+    "model": "opus",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 0,
+    "percentage": 0
+  }
+}

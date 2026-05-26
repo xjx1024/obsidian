@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779073302438-ls225x8l0",
+  "providerId": "claude",
+  "title": "撰写自来水公司计量日宣传资料",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779073302439,
+  "updatedAt": 1779097337763,
+  "lastResponseAt": 1779090244670,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "10db0e28-2650-4a08-8482-4a7cf93472f3"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 49263,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 57282,
+    "contextWindow": 200000,
+    "contextTokens": 106545,
+    "percentage": 53,
+    "contextWindowIsAuthoritative": true
+  }
+}

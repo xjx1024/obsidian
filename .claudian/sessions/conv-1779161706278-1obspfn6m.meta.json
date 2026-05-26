@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779161706278-1obspfn6m",
+  "providerId": "claude",
+  "title": "调研 Claude Code 工作原理",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779161706278,
+  "updatedAt": 1779168770867,
+  "lastResponseAt": 1779168770867,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "9c9b1ea6-79f5-4f21-b9bc-09c258f8588f"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro",
+    "inputTokens": 60,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 71936,
+    "contextWindow": 200000,
+    "contextTokens": 71996,
+    "percentage": 36,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779432477273-821zr4ees",
+  "providerId": "claude",
+  "title": "解释 Vibe Coding 概念",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779432477274,
+  "updatedAt": 1779437082136,
+  "lastResponseAt": 1779432503363,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "60c38df1-6ed0-4122-b04d-5e8dc9e4df53"
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 417,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 30080,
+    "contextWindow": 200000,
+    "contextTokens": 30497,
+    "percentage": 15,
+    "contextWindowIsAuthoritative": true
+  }
+}

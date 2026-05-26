@@ -1,0 +1,26 @@
+{
+  "id": "conv-1779437109624-mtml13gdv",
+  "providerId": "claude",
+  "title": "查询公司年报上报网址",
+  "titleGenerationStatus": "success",
+  "createdAt": 1779437109624,
+  "updatedAt": 1779531328448,
+  "lastResponseAt": 1779531271502,
+  "sessionId": "0b63fa76-08da-445a-828f-4f989e15116e",
+  "providerState": {
+    "providerSessionId": "0b63fa76-08da-445a-828f-4f989e15116e",
+    "previousProviderSessionIds": [
+      "c14b6d59-d93d-461f-aa18-0357eb749c56"
+    ]
+  },
+  "usage": {
+    "model": "opus[1m]",
+    "inputTokens": 336831,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 20864,
+    "contextWindow": 1000000,
+    "contextTokens": 357695,
+    "percentage": 36,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "conv-1779531478796-tog3qy9mk",
+  "providerId": "claude",
+  "title": "OpenClaude CN",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1779531478796,
+  "updatedAt": 1779618766382,
+  "lastResponseAt": 1779618766382,
+  "sessionId": "9ef7c3fc-269a-4ec9-a8fd-9e2df09c4ebd",
+  "providerState": {
+    "providerSessionId": "9ef7c3fc-269a-4ec9-a8fd-9e2df09c4ebd"
+  },
+  "currentNote": "raw/01-all/未命名 5.md",
+  "usage": {
+    "model": "opus[1m]",
+    "inputTokens": 116,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 69888,
+    "contextWindow": 1000000,
+    "contextTokens": 70004,
+    "percentage": 7,
+    "contextWindowIsAuthoritative": true
+  }
+}
